@@ -1,4 +1,6 @@
 package com.example.BankManagementSystem.enums;
 
-public class AccountType {
+public enum AccountType {
+    SAVINGS,
+    CURRENT
 }

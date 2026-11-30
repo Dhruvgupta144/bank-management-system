@@ -1,4 +1,4 @@
-package com.example.BankManagementSystem.entity;
+package com.example.BankManagementSystem.enums;
 
 public enum CustomerStatus {
     ACTIVE,
